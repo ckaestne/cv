@@ -39,7 +39,7 @@ object CV {
                 <div><a href="http://www.cs.cmu.edu/">School of Computer Science</a></div>
                 <div><a href="http://www.cmu.edu/">Carnegie Mellon University</a></div>
                 <div>&nbsp;</div>
-                <div>Office: TCS <a href="https://vignette.wikia.nocookie.net/juggle/images/e/e2/534_200.gif">345</a></div>
+                <div>Office: TCS <a href="https://jugglinglab.org/anim?345">345</a></div>
                 <div>Email: kaestner (at) cs.cmu.edu</div>
                 <div itemprop="address" itemscope=" " itemtype="http://data-vocabulary.org/Address">
                     Mailing Address: C. Kaestner, S3D - TCS Hall 430,
