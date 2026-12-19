@@ -450,6 +450,7 @@ object Venues {
     val MSR18 = MSR(2018).location("Gothenburg").publisher(ACM).acceptanceRate(37+11, 145).month(5)
     val ICSE18 = ICSE(2018).month(5).location("Gothenburg").acceptanceRate(105, 502).publisher(ACM)
     val ICSE20 = ICSE(2020).month(5).location("Seoul").acceptanceRate(129 , 617).publisher(ACM)
+    val ICSE27 = ICSE(2027).location("Dublin").acceptanceRate(396, 2375)
 }
 
 object CVPublications {
@@ -5566,7 +5567,7 @@ Responsible AI (RAI) tools—checklists, templates, and governance processes—o
     val icse27_guardrails = InProceedings(
         Seq(Hong, She, Kang, Timperley, Kaestner),
         "Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents",
-        ICSE(2027).location("Dublin"),
+        ICSE27,
         ToAppear(),
         Map(ARXIVLink -> URL("https://arxiv.org/abs/2604.15579")),
         """
@@ -5577,7 +5578,7 @@ Responsible AI (RAI) tools—checklists, templates, and governance processes—o
     val icse27_harness = InProceedings(
         Seq(Yang, XZhao, Wu, Kaestner),
         "Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation",
-        ICSE(2027).location("Dublin"),
+        ICSE27,
         ToAppear(),
         Map(ARXIVLink -> URL("https://arxiv.org/abs/2607.08938")),
         """
@@ -5588,7 +5589,7 @@ Responsible AI (RAI) tools—checklists, templates, and governance processes—o
     val icse27_codereview = InProceedings(
         Seq(SAgarwal, Miller, Kaestner, Vasilescu),
         "3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse",
-        ICSE(2027).location("Dublin"),
+        ICSE27,
         ToAppear(),
         Map(ARXIVLink -> URL("https://arxiv.org/abs/2607.07980")),
         """
@@ -5599,7 +5600,7 @@ Responsible AI (RAI) tools—checklists, templates, and governance processes—o
     val icse27_trust = InProceedings(
         Seq(Paramitha, Paidipalli, LWilliams, Kaestner),
         "Relubricating the Software Supply Chain: How Practitioners' Trust Evolves Through Automation and Guardians",
-        ICSE(2027).location("Dublin"),
+        ICSE27,
         ToAppear(),
         Map(ARXIVLink -> URL("https://arxiv.org/abs/2608.20675")),
         """
