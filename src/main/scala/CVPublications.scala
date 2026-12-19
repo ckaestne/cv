@@ -452,6 +452,7 @@ object Venues {
     val MSR18 = MSR(2018).location("Gothenburg").publisher(ACM).acceptanceRate(37+11, 145).month(5)
     val ICSE18 = ICSE(2018).month(5).location("Gothenburg").acceptanceRate(105, 502).publisher(ACM)
     val ICSE20 = ICSE(2020).month(5).location("Seoul").acceptanceRate(129 , 617).publisher(ACM)
+    val ICSE27 = ICSE(2027).location("Dublin").acceptanceRate(396, 2375)
 }
 
 object CVPublications {
@@ -5543,38 +5544,6 @@ Responsible AI (RAI) tools—checklists, templates, and governance processes—o
     ).topic(seai, requirements).selected()
     
 
-    val arxiv26_guardrails = TechReport(
-        Seq(Hong, She, Kang, Timperley, Kaestner),
-        "Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents",
-        2026, 4, ARXIV, "2604.15579",
-        Map(ARXIVLink -> URL("https://arxiv.org/abs/2604.15579")),
-        """
-        There is increasing interest in integrating AI agents that invoke tools into domain-specific commercial software, where unintended tool calls can cause serious security and safety incidents. This has drawn growing research attention, and many agent security and safety benchmarks have emerged. They implicitly shape how the community approaches security and safety. Yet existing work exhibits a blind spot: it emphasizes training-based methods and neural guardrails, which reduce the likelihood of insecure or unsafe actions but cannot guarantee their prevention. It generally overlooks opportunities for deductive, symbolic guardrails grounded in standard software engineering practices, which can provide guarantees for some security and safety requirements. Our study has three parts: (1) a systematic review of 80 agent security and safety benchmarks finding that that 85% of benchmarks do not state verifiable requirements (61% provide none, and 24% give only high-level goals); (2) an applicability analysis of which security and safety requirements symbolic guardrails can and cannot enforce on τ2-Bench, CAR-bench, and MedAgentBench, finding that 74% of requirements are symbolically enforceable and 95% of these need only simple, low-cost checks; and (3) an empirical evaluation of symbolic guardrails on the same three benchmarks, finding that symbolic guardrails improve security and safety without sacrificing utility, and often improve it. Our work draws attention to the potential for symbolic guardrails for AI agents, suggesting them as an overlooked but practical path toward deploying domain-specific AI agents in risk-averse commercial software.
-        """
-    ).topic(security, seai)
-
-
-
-    val arxiv26_harness = TechReport(
-        Seq(Yang, XZhao, Wu, Kaestner),
-        "Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation",
-        2026, 7, ARXIV, "2607.08938",
-        Map(ARXIVLink -> URL("https://arxiv.org/abs/2607.08938")),
-        """
-        Frontier LLM agents are automating many business tasks, but their high inference cost makes large-scale deployment unsustainable. Small language models (SLMs) offer a cheaper alternative, yet they typically fall short when swapped into a harness designed for a frontier LLM. We show that for many routine business tasks, SLM agents can match LLM performance at 90% lower cost, when paired with an adapted harness that can be automatically discovered by a meta agent. The key insight is that much of the task difficulty is shared across instances and can be lifted from the model into the harness via tailored instructions, tools, and orchestration loops. To study this systematically, we create a framework that maps agent failure modes to harness adaptation strategies, and build a harness optimizer that automatically discovers effective adaptations from failure trajectories. Across seven business-oriented agentic tasks and three SLM families, we found optimized harnesses significantly improve performance on 16 of 21 task-SLM pairs, with seven pairs closing the SLM-LLM performance gap and the best SLM agent recovering 89.7% of LLM performance at 4% of the cost. Our analysis further shows that adaptation works best for tasks with more repetitive workflows and for SLMs with sufficient base capabilities. Together, these results suggest that harness adaptation can expand the practical deployment range of SLM agents in routine business tasks.
-        """
-    ).topic(seai)
-
-    val arxiv26_codereview = TechReport(
-        Seq(SAgarwal, Miller, Kaestner, Vasilescu),
-        "3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse",
-        2026, 7, ARXIV, "2607.07980",
-        Map(ARXIVLink -> URL("https://arxiv.org/abs/2607.07980")),
-        """
-        Coding agents now author entire pull requests, and practitioners sharply disagree about what this does to code review: whether it becomes the bottleneck, whether human review is still necessary, and whether it quietly erodes the understanding that it once built. Repository-mining studies measure surface trends but seldom explain the mechanisms beneath them, and the trends themselves prove unstable. A motivating observational analysis of public GitHub activity finds that agent-authored pull requests are reviewed less often, merged several times faster, and discussed less than human-authored ones, yet the direction of these trends flips under different but equally defensible analysis choices, so the traces establish what is changing without explaining why. To recover the mechanisms, we synthesize practitioner discourse at scale into an explanatory theory: we collect 38,709 grey-literature documents (engineering blogs and Reddit threads), filter to those substantively about code review, and code a stratified random sample of 3,100 with an LLM-assisted pipeline, from which we build a causal model of 26 constructs and 67 relationships (64 directed, 3 contested). Its organizing claim is that review is the control point through which a coding agent's effect on software is decided, and that AI does not fix the sign of that effect: the team sets it, through the expertise its humans bring and how it structures the review process. The theory makes the competing positions explicit and turns "AI is changing code review" into falsifiable propositions with named constructs and moderators. As a secondary contribution, we offer the underlying LLM-assisted, grey-literature theory-building method as a scalable template for software-engineering research, with a public implementation.
-        """
-    ).topic(empirical, aicoding)
-
     val arxiv26_shadowpc = TechReport(
         Seq(Kaestner, Hilton, Bell, GomesNeto),
         "The ICSE 2026 Shadow PC: Training the Next Generation of Reviewers Through Deliberate Practice",
@@ -5584,16 +5553,6 @@ Responsible AI (RAI) tools—checklists, templates, and governance processes—o
         Peer review is essential to software engineering research, yet reviewer training remains largely implicit. We describe the ICSE 2026 Shadow PC, a redesigned program emphasizing deliberate practice at scale. Key innovations include multi-phase structure with calibration and peer feedback, strict separation from the main PC, and a pathway toward leadership development. With 102 participants completing the program and reviewing 117 papers, 97% recommending the experience, and positive reception from authors (67% finding reviews helpful), the program demonstrates that rigorous reviewer training is achievable at scale. We share lessons learned and propose shadow PC area chairs as a mechanism for sustainable scaling and leadership development.
         """
     )
-
-    val arxiv26_trust = TechReport(
-        Seq(Paramitha, Paidipalli, LWilliams, Kaestner),
-        "The Rising Cost of Trust: Practitioners' Trust Signals, Controls, and Responses in the Software Supply Chain",
-        2026, 8, ARXIV, "2608.20675",
-        Map(ARXIVLink -> URL("https://arxiv.org/abs/2608.20675")),
-        """
-        The software supply chain is becoming more complex, and AI is reshaping its threat landscape, e.g., raising concerns about the quality of AI-generated dependencies. Seen through the lens of trust, the stakes of eroding trust in the software supply chain are high, yet we lack an empirical baseline on practitioners' trust. The goal of this study is to aid software practitioners in taking informed actions as trust in the software supply chain evolves, through an interview study with 38 practitioners. We conducted semi-structured interviews with industry and open-source practitioners, focusing on their revealed preferences (the controls they adopted) rather than their stated attitudes, and analyzed the data using thematic analysis grounded in established trust concepts from the social sciences. We find that trust is eroding, which is becoming costly: aware practitioners are accumulating controls. To cope with the rising cost of trust, practitioners automate verification, delegate trust decisions to guardians, or consider exiting the software supply chain entirely. Understanding software supply chain dynamics through the lens of trust provides the vocabulary and concepts (e.g., guardians of trust, system trust, signals) to shape future interventions for a well-functioning supply chain with appropriate levels of trust.
-        """
-    ).topic(security, opensource, empirical)
 
     val scored26 = InProceedings(
         Seq(Paramitha, Kaestner, LWilliams),
@@ -5630,6 +5589,50 @@ Responsible AI (RAI) tools—checklists, templates, and governance processes—o
         Contestability, the ability for impacted parties to dispute algorithmic systems, has emerged in computing and legal circles as a provision against harmful algorithmic behaviour. However, contestability is an inherently social process: its effectiveness is impacted by context-dependent factors and user needs, often in non-obvious ways. To support the design of contestable systems, we present Questions for Contestable Design (QCD), a design toolkit to encourage practitioners to examine the sociotechnical context of their algorithmic systems. We derived QCD through an interdisciplinary scoping review of academic literature. Then, we conducted interviews with practitioners and hosted a design workshop to understand how QCD shapes the design of contestable systems. Altogether, we found that QCD motivates a deeper reflection and understanding of the sociotechnical context surrounding contestable algorithmic systems.
         """
     ).topic(seai, requirements, empirical)
+
+    val icse27_guardrails = InProceedings(
+        Seq(Hong, She, Kang, Timperley, Kaestner),
+        "Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents",
+        ICSE27,
+        ToAppear(),
+        Map(ARXIVLink -> URL("https://arxiv.org/abs/2604.15579")),
+        """
+        There is increasing interest in integrating AI agents that invoke tools into domain-specific commercial software, where unintended tool calls can cause serious security and safety incidents. This has drawn growing research attention, and many agent security and safety benchmarks have emerged. They implicitly shape how the community approaches security and safety. Yet existing work exhibits a blind spot: it emphasizes training-based methods and neural guardrails, which reduce the likelihood of insecure or unsafe actions but cannot guarantee their prevention. It generally overlooks opportunities for deductive, symbolic guardrails grounded in standard software engineering practices, which can provide guarantees for some security and safety requirements. Our study has three parts: (1) a systematic review of 80 agent security and safety benchmarks finding that that 85% of benchmarks do not state verifiable requirements (61% provide none, and 24% give only high-level goals); (2) an applicability analysis of which security and safety requirements symbolic guardrails can and cannot enforce on τ2-Bench, CAR-bench, and MedAgentBench, finding that 74% of requirements are symbolically enforceable and 95% of these need only simple, low-cost checks; and (3) an empirical evaluation of symbolic guardrails on the same three benchmarks, finding that symbolic guardrails improve security and safety without sacrificing utility, and often improve it. Our work draws attention to the potential for symbolic guardrails for AI agents, suggesting them as an overlooked but practical path toward deploying domain-specific AI agents in risk-averse commercial software.
+        """
+    ).topic(security, seai).selected()
+
+    val icse27_harness = InProceedings(
+        Seq(Yang, XZhao, Wu, Kaestner),
+        "Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation",
+        ICSE27,
+        ToAppear(),
+        Map(ARXIVLink -> URL("https://arxiv.org/abs/2607.08938")),
+        """
+        Frontier LLM agents are automating many business tasks, but their high inference cost makes large-scale deployment unsustainable. Small language models (SLMs) offer a cheaper alternative, yet they typically fall short when swapped into a harness designed for a frontier LLM. We show that for many routine business tasks, SLM agents can match LLM performance at 90% lower cost, when paired with an adapted harness that can be automatically discovered by a meta agent. The key insight is that much of the task difficulty is shared across instances and can be lifted from the model into the harness via tailored instructions, tools, and orchestration loops. To study this systematically, we create a framework that maps agent failure modes to harness adaptation strategies, and build a harness optimizer that automatically discovers effective adaptations from failure trajectories. Across seven business-oriented agentic tasks and three SLM families, we found optimized harnesses significantly improve performance on 16 of 21 task-SLM pairs, with seven pairs closing the SLM-LLM performance gap and the best SLM agent recovering 89.7% of LLM performance at 4% of the cost. Our analysis further shows that adaptation works best for tasks with more repetitive workflows and for SLMs with sufficient base capabilities. Together, these results suggest that harness adaptation can expand the practical deployment range of SLM agents in routine business tasks.
+        """
+    ).topic(seai).selected()
+
+    val icse27_codereview = InProceedings(
+        Seq(SAgarwal, Miller, Kaestner, Vasilescu),
+        "3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse",
+        ICSE27,
+        ToAppear(),
+        Map(ARXIVLink -> URL("https://arxiv.org/abs/2607.07980")),
+        """
+        Coding agents now author entire pull requests, and practitioners sharply disagree about what this does to code review: whether it becomes the bottleneck, whether human review is still necessary, and whether it quietly erodes the understanding that it once built. Repository-mining studies measure surface trends but seldom explain the mechanisms beneath them, and the trends themselves prove unstable. A motivating observational analysis of public GitHub activity finds that agent-authored pull requests are reviewed less often, merged several times faster, and discussed less than human-authored ones, yet the direction of these trends flips under different but equally defensible analysis choices, so the traces establish what is changing without explaining why. To recover the mechanisms, we synthesize practitioner discourse at scale into an explanatory theory: we collect 38,709 grey-literature documents (engineering blogs and Reddit threads), filter to those substantively about code review, and code a stratified random sample of 3,100 with an LLM-assisted pipeline, from which we build a causal model of 26 constructs and 67 relationships (64 directed, 3 contested). Its organizing claim is that review is the control point through which a coding agent's effect on software is decided, and that AI does not fix the sign of that effect: the team sets it, through the expertise its humans bring and how it structures the review process. The theory makes the competing positions explicit and turns "AI is changing code review" into falsifiable propositions with named constructs and moderators. As a secondary contribution, we offer the underlying LLM-assisted, grey-literature theory-building method as a scalable template for software-engineering research, with a public implementation.
+        """
+    ).topic(empirical, aicoding).selected()
+
+    val icse27_trust = InProceedings(
+        Seq(Paramitha, Paidipalli, LWilliams, Kaestner),
+        "Relubricating the Software Supply Chain: How Practitioners' Trust Evolves Through Automation and Guardians",
+        ICSE27,
+        ToAppear(),
+        Map(ARXIVLink -> URL("https://arxiv.org/abs/2608.20675")),
+        """
+        The software supply chain is becoming more complex, and AI is reshaping its threat landscape, e.g., raising concerns about the quality of AI-generated dependencies. Seen through the lens of trust, the stakes of eroding trust in the software supply chain are high, yet we lack an empirical baseline on practitioners' trust. The goal of this study is to aid software practitioners in taking informed actions as trust in the software supply chain evolves, through an interview study with 38 practitioners. We conducted semi-structured interviews with industry and open-source practitioners, focusing on their revealed preferences (the controls they adopted) rather than their stated attitudes, and analyzed the data using thematic analysis grounded in established trust concepts from the social sciences. We find that trust is eroding, which is becoming costly: aware practitioners are accumulating controls. To cope with the rising cost of trust, practitioners automate verification, delegate trust decisions to guardians, or consider exiting the software supply chain entirely. Understanding software supply chain dynamics through the lens of trust provides the vocabulary and concepts (e.g., guardians of trust, system trust, signals) to shape future interventions for a well-functioning supply chain with appropriate levels of trust.
+        """
+    ).topic(security, opensource, empirical).selected()
 
     val mlipbook = Book(
         Seq(Kaestner),

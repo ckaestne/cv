@@ -114,7 +114,8 @@ object Research {
         </p>,
         <span>Representative work: interdisciplinary collaboration {cite(icse22_seai)}, 
             grounding model testing in system requirements {cite(emnlp23,ase24,icsenier23,acl26)},
-            anticipating and mitigating model mistakes {cite(chi26,cain25,arxiv26_guardrails)}, and
+            anticipating and mitigating model mistakes {cite(chi26,cain25,icse27_guardrails)},
+            how coding agents change development practices {cite(icse27_codereview, msr26)}, and
             the open-access textbook <em>Machine Learning in Production</em>
             {cite(mlipbook)}. <a href="publications.html">Related publications &rarr;</a></span>
     )
@@ -137,7 +138,7 @@ object Research {
         </p>,
         <span>Representative work: sandboxing {cite(icse21_malicious)},
             fake stars {cite(icse26_fakestars)}, dependency abandonment {cite(fse23,icse25_abandonment,
-            icse26_abandonment)}, and coordination across forks in open source {cite(fse19forks, icse20forks)}.
+            icse26_abandonment)}, eroding trust in the supply chain {cite(icse27_trust, scored26)}, and coordination across forks in open source {cite(fse19forks, icse20forks)}.
              &mdash;
             <a href="publications.html">related publications &rarr;</a></span>
     )
