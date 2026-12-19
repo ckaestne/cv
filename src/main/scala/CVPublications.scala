@@ -269,6 +269,7 @@ object Coauthors {
     val Paramitha = Person("Ranindya", "Paramitha", "North Carolina State University")
     val Paidipalli = Person("Siri", "Paidipalli", "North Carolina State University")
     val LWilliams = Person("Laurie", "Williams", "North Carolina State University")
+    val PMorrison = Person("Pat", "Morrison", "North Carolina State University")
 }
 
 
@@ -5604,6 +5605,18 @@ Responsible AI (RAI) tools—checklists, templates, and governance processes—o
         Practitioners evaluating open-source dependencies rely on inexpensive trust indicators—such as stars, download counts, and contributor activity—rather than conducting thorough code reviews, assuming these metrics indicate genuine trustworthiness. While prior research has examined individual metric manipulation, the broader ecosystem of signal degradation and corresponding organizational responses remain largely unstudied. This investigation examined 252 Google Search results and 870 Reddit discussions to understand how practitioners assess dependency reliability. The analysis revealed that trust signals weaken due to three concurrent factors: deliberate tampering, deceptive practices that mimic legitimate activity, and unintentional AI-driven inflation. The documented ecosystem responses emphasize recommendations over concrete implementation: just over half of Google results offer guidance without evidence of implementation. Proposed solutions typically involve substituting different signals or combining multiple ones—approaches now equally vulnerable to manipulation. The emergence of legitimate AI tools causing signal degradation shows minimal documented behavioral adjustment. This gap between recognized solutions and actual implementation resembles a market characterized by information asymmetry, where counterfeiting costs less than earning credibility. The authors argue that relying on individual verification is impractical and recommend mandatory cryptographic verification methods to establish universal security standards.
         """
     ).topic(security, opensource, empirical, survey)
+
+    val ieeesp26 = Article(
+        Seq(Kaestner, Wermke, Kapravelos, PMorrison, Enck, LWilliams),
+        "AI and the Software Supply Chain—It's Messy",
+        Journal("IEEE-S&P", 2026, "IEEE Security & Privacy").volume(24).number(6).month(11).publisher(IEEE),
+        Pages(110,114),
+        Map(PDF -> PDFFile("ieeesp26.pdf"),
+            DOI -> DOI("10.1109/MSEC.2026.3738159")),
+        """
+        AI stresses the software supply chain at several points: attacks get cheaper, maintainers drown in sloppy AI contributions, model and skill registries repeat old mistakes, and coding agents run unsafely. We argue for focusing on indirect effects and system thinking rather than giving in to hype or doom.
+        """
+    ).topic(security, opensource, seai)
 
     val mlipbook = Book(
         Seq(Kaestner),
