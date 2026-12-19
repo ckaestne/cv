@@ -270,6 +270,7 @@ object Coauthors {
     val Paidipalli = Person("Siri", "Paidipalli", "North Carolina State University")
     val LWilliams = Person("Laurie", "Williams", "North Carolina State University")
     val PMorrison = Person("Pat", "Morrison", "North Carolina State University")
+    val VXia = Person("Veronica", "Xia", "McGill University")
 }
 
 
@@ -5617,6 +5618,18 @@ Responsible AI (RAI) tools—checklists, templates, and governance processes—o
         AI stresses the software supply chain at several points: attacks get cheaper, maintainers drown in sloppy AI contributions, model and skill registries repeat old mistakes, and coding agents run unsafely. We argue for focusing on indirect effects and system thinking rather than giving in to hype or doom.
         """
     ).topic(security, opensource, seai)
+
+    val chase27 = InProceedings(
+        Seq(VXia, Kaestner, JGuo),
+        "“Questioning Builds a Way”: Encouraging Sociotechnical Design Thinking for Contestability",
+        Conference("CHASE", 2027, "International Conference on Cooperative and Human Aspects of Software Engineering").
+            month(4).location("Dublin, Ireland").acceptanceRate(30, 116).publisher(IEEE),
+        ToAppear(),
+        Map(),
+        """
+        Contestability, the ability for impacted parties to dispute algorithmic systems, has emerged in computing and legal circles as a provision against harmful algorithmic behaviour. However, contestability is an inherently social process: its effectiveness is impacted by context-dependent factors and user needs, often in non-obvious ways. To support the design of contestable systems, we present Questions for Contestable Design (QCD), a design toolkit to encourage practitioners to examine the sociotechnical context of their algorithmic systems. We derived QCD through an interdisciplinary scoping review of academic literature. Then, we conducted interviews with practitioners and hosted a design workshop to understand how QCD shapes the design of contestable systems. Altogether, we found that QCD motivates a deeper reflection and understanding of the sociotechnical context surrounding contestable algorithmic systems.
+        """
+    ).topic(seai, requirements, empirical)
 
     val mlipbook = Book(
         Seq(Kaestner),
