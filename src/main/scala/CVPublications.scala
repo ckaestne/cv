@@ -3750,7 +3750,7 @@ executing real software containing variability.""").topic(vaanalysis)
         We propose a different solution: Instead of taking the measurements from the real system, we learn the model using samples from other sources, such as simulators that approximate performance of the real system at low cost. We define a cost model that transform the traditional view of model learning into a multi-objective problem that not only takes into account model accuracy but also measurements effort as well.
         We evaluate our cost-aware transfer learning solution using real world configurable software including (i) a robotic system, (ii) 3 different stream processing applications, and (iii) a NoSQL database system. The experimental results demonstrate that our approach can achieve (a) high prediction accuracy as well as (b) high model reliability with only few samples from the target environment.
         """
-      ).topic(nfp,sensitivity)
+      ).topic(nfp,sensitivity).note("Shortlisted for the SEAMS 2027 Most Influential Paper Award")
 
 
 
