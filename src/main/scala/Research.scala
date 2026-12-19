@@ -114,7 +114,7 @@ object Research {
         </p>,
         <span>Representative work: interdisciplinary collaboration {cite(icse22_seai)}, 
             grounding model testing in system requirements {cite(emnlp23,ase24,icsenier23,acl26)},
-            anticipating and mitigating model mistakes {cite(chi26,cain25,arxiv26_guardrails)}, and
+            anticipating and mitigating model mistakes {cite(chi26,cain25,icse27_guardrails)}, and
             the open-access textbook <em>Machine Learning in Production</em>
             {cite(mlipbook)}. <a href="publications.html">Related publications &rarr;</a></span>
     )
