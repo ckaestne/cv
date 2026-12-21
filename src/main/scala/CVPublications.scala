@@ -74,7 +74,7 @@ object Coauthors {
     val Borba = Person("Paulo", "Borba", URL("http://www.cin.ufpe.br/~phmb/"), "Federal University of Pernambuco")
     val HNguyen = Person("Hung Viet", "Nguyen", URL("http://home.engineering.iastate.edu/~hungnv/"), "Iowa State University")
     val TNguyen = Person("Tien N.", "Nguyen", URL("http://home.engineering.iastate.edu/~tien/"), "Iowa State University")
-    val Nadi = Person("Sarah", "Nadi", URL("http://www.sarahnadi.org/"), "Technische Universität Darmstadt")
+    val Nadi = Person("Sarah", "Nadi", URL("http://www.sarahnadi.org/"), "New York University Abu Dhabi")
     val Coker = Person("Zack", "Coker", "Carnegie Mellon University")
     val Hasan = Person("Samir", "Hasan", "Auburn University")
     val Overbey = Person("Jeffrey", "Overbey", "Auburn University")
@@ -271,6 +271,7 @@ object Coauthors {
     val LWilliams = Person("Laurie", "Williams", "North Carolina State University")
     val PMorrison = Person("Pat", "Morrison", "North Carolina State University")
     val VXia = Person("Veronica", "Xia", "McGill University")
+    val Baltes = Person("Sebastian", "Baltes", "Heidelberg University")
 }
 
 
@@ -5633,6 +5634,16 @@ Responsible AI (RAI) tools—checklists, templates, and governance processes—o
         The software supply chain is becoming more complex, and AI is reshaping its threat landscape, e.g., raising concerns about the quality of AI-generated dependencies. Seen through the lens of trust, the stakes of eroding trust in the software supply chain are high, yet we lack an empirical baseline on practitioners' trust. The goal of this study is to aid software practitioners in taking informed actions as trust in the software supply chain evolves, through an interview study with 38 practitioners. We conducted semi-structured interviews with industry and open-source practitioners, focusing on their revealed preferences (the controls they adopted) rather than their stated attitudes, and analyzed the data using thematic analysis grounded in established trust concepts from the social sciences. We find that trust is eroding, which is becoming costly: aware practitioners are accumulating controls. To cope with the rising cost of trust, practitioners automate verification, delegate trust decisions to guardians, or consider exiting the software supply chain entirely. Understanding software supply chain dynamics through the lens of trust provides the vocabulary and concepts (e.g., guardians of trust, system trust, signals) to shape future interventions for a well-functioning supply chain with appropriate levels of trust.
         """
     ).topic(security, opensource, empirical).selected()
+
+    val shadowpc27 = Manuscript(
+        Seq(Baltes, Bell, Hilton, Kaestner, Nadi),
+        "The Last ICSE Shadow PC: Lessons for Junior PCs in the Age of Generative AI",
+        2026, 12,
+        Map(PDF -> PDFFile("shadow27.pdf")),
+        """
+        The ICSE 2027 Shadow PC was the second run of a redesigned professional development program to train reviewers that emphasizes deliberate practice at scale. We report what changed in 2027 (shadow area chairs and a second synchronous session aimed at discussions) and what did not (attrition). The comparison with ICSE decisions shows that shadow reviewers were more lenient, and author feedback indicates that they found the same problems as the main PC. We also discuss some of the open challenges that remain for running PC training programs at scale.
+        """
+    )
 
     val mlipbook = Book(
         Seq(Kaestner),

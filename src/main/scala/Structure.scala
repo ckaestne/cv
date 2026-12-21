@@ -138,6 +138,29 @@ object TechReport {
     }
 }
 
+/** a paper that is available (e.g., as PDF) but not formally published anywhere; listed with the technical reports */
+object Manuscript {
+    def apply(authors: Seq[Person],
+              title: String,
+              year: Int, month: Int,
+              links: Map[LinkKind, URL],
+              abstr: String) =
+        new Publication(renderer, authors, title, Venue("", year, "", KTechnicalReport, None).month(month), null, links, abstr)
+
+    val renderer = new PublicationRenderer {
+        def renderRest[A](pub: Publication, style: BibStyle, formater: Formater[A]): A =
+            formater.concat(
+                formater.text("Manuscript, "),
+                pub.venue.renderDate(formater),
+                formater.dot
+            )
+
+        override def getBibtexFields(p: Publication) = super.getBibtexFields(p) + ("note" -> "Manuscript")
+
+        override def toBibtex(p: Publication): String = super.toBibtex(p).replaceFirst("^@techreport", "@unpublished")
+    }
+}
+
 
 object Book {
     def apply(authors: Seq[Person],
